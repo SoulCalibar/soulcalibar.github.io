@@ -39,16 +39,48 @@ const projects = [
     title: 'Social Network Platform',
     tag: 'Full-Stack',
     description:
-      'A feature-rich social media application with real-time messaging via WebSockets, post feeds, user authentication, and interactive engagement features. Built with a modern reactive frontend and RESTful API backend.',
-    tech: ['Vue.js', 'Node.js', 'WebSockets', 'MongoDB', 'JWT'],
+      'A full social network with private profiles, follow requests, group events, live chat, and notifications.',
+    tech: ['Go', 'Vue.js', 'WebSockets', 'Concurrency', 'SQLite', 'REST API', 'Authentication', 'Docker', 'Unit Testing', 'HTML/CSS'],
     accent: 'amethyst',
   },
   {
     title: 'Forum Application',
     tag: 'Full-Stack',
     description:
-      'A threaded discussion forum with category-based organization, user roles, and real-time updates. Features include markdown support, search functionality, and moderation tools.',
-    tech: ['Go', 'SQLite', 'JavaScript', 'REST API', 'Authentication'],
+      'A web forum where registered users post, comment, like, and dislike, and anyone can read and browse by category.',
+    tech: ['Go', 'SQLite', 'Docker', 'Authentication', 'HTML/CSS'],
+    accent: 'crimson',
+  },
+  {
+    title: 'Mini-Framework',
+    tag: 'Framework Design',
+    description:
+      'A tiny JavaScript framework with its own virtual DOM, routing, state, and events, plus a to-do app built on it.',
+    tech: ['JavaScript', 'Framework Design', 'Unit Testing', 'Node.js', 'HTML/CSS'],
+    accent: 'amethyst',
+  },
+  {
+    title: 'Real-Time Forum',
+    tag: 'Full-Stack',
+    description:
+      "A single-page forum with live private messaging, where you can see who's online and get new messages without refreshing.",
+    tech: ['JavaScript', 'Go', 'WebSockets', 'REST API', 'SQLite', 'Docker', 'Authentication', 'HTML/CSS'],
+    accent: 'crimson',
+  },
+  {
+    title: 'Pac-Man, From Scratch',
+    tag: 'Game Development',
+    description:
+      'A playable Pac-Man with its own small game engine, four ghosts that each hunt differently, and randomly generated mazes.',
+    tech: ['JavaScript', 'Game Development', 'Game AI', 'Algorithms', 'HTML/CSS'],
+    accent: 'amethyst',
+  },
+  {
+    title: 'GraphQL Profile Dashboard',
+    tag: 'Data Visualization',
+    description:
+      'A retro terminal dashboard that signs in to a school platform and turns your live progress data into animated charts.',
+    tech: ['GraphQL', 'JavaScript', 'Data Visualization (SVG)', 'Authentication (JWT)', 'HTML/CSS'],
     accent: 'crimson',
   },
 ];
